@@ -1,0 +1,12 @@
+{
+    "name": "node-red-project",
+    "description": "A Node-RED Project",
+    "version": "0.0.1",
+    "private": true,
+    "dependencies": {
+        "node-red-contrib-modbus": "~5.45.2",
+        "node-red-contrib-queue-gate": "~1.5.5",
+        "node-red-dashboard": "~3.6.6",
+        "node-red-node-ui-table": "~0.4.5"
+    }
+}
